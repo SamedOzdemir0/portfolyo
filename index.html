@@ -10,11 +10,14 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta
       name="description"
-      content="Samed Özdemir'in projeleri, becerileri ve iletişim bilgileri."
+      content="Samed Özdemir'in yazılım geliştirme, web teknolojileri ve oyun geliştirme portfolyosu."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Samed Özdemir | Yazılım Geliştirici" />
+    <meta property="og:description" content="Web teknolojileri ve oyun geliştirme alanlarında çalışmalarım, projelerim ve becerilerim." />
     <meta name="theme-color" content="#0d0d0f" />
     <title>Samed Özdemir | Yazılım Geliştirici</title>
-    <link rel="icon" type="image/svg+xml" href="Photos/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="Photos/favicon.svg" sizes="any" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,9 +27,10 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body data-theme="dark">
+    <a class="skip-link" href="#main" data-tr="İçeriğe geç" data-en="Skip to content">İçeriğe geç</a>
     <!-- ─── NAVIGATION ─── -->
-    <nav>
-      <div class="nav-logo">{ <span>Samed Özdemir</span> }</div>
+    <nav aria-label="Ana menü" data-nav-label>
+      <a class="nav-logo" href="#hero" aria-label="Samed Özdemir ana sayfa">{ <span>Samed Özdemir</span> }</a>
       <div class="nav-right">
         <button
           class="menu-btn"
@@ -65,10 +69,10 @@
           </li>
         </ul>
         <div class="nav-controls">
-          <button class="lang-toggle" id="langBtn" type="button" title="Dil değiştir" aria-label="Dil değiştir">
+          <button class="lang-toggle" id="langBtn" type="button" title="Dili İngilizce yap" aria-label="Dili İngilizce yap">
             EN
           </button>
-          <button class="icon-btn" id="themeBtn" type="button" title="Tema değiştir" aria-label="Tema değiştir">
+          <button class="icon-btn" id="themeBtn" type="button" title="Açık temaya geç" aria-label="Açık temaya geç">
             ☀️
           </button>
         </div>
@@ -76,56 +80,57 @@
     </nav>
 
     <!-- ─── HERO ─── -->
+    <main id="main">
     <section class="hero" id="hero">
-      <div class="status-pill">
-        <div class="status-dot"></div>
-        <span
-          data-tr="Müsait — yeni fırsatlara açığım"
-          data-en="Available — open to new opportunities"
-        >
-          Müsait — yeni fırsatlara açığım
-        </span>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span data-tr="Yeni fırsatlara açığım" data-en="Open to new opportunities">Yeni fırsatlara açığım</span>
+          </div>
+          <p class="hero-eyebrow" data-tr="WEB · BACKEND · BULUT · OYUN" data-en="WEB · BACKEND · CLOUD · GAMES">
+            WEB · BACKEND · BULUT · OYUN
+          </p>
+          <h1>
+            <span class="hero-greeting" data-tr="Merhaba, ben" data-en="Hello, I'm">Merhaba, ben</span>
+            <span class="hero-name">Samed Özdemir<span class="hero-period">.</span></span>
+          </h1>
+          <p class="hero-desc"
+            data-tr="Web ve oyun geliştirme alanlarında fikirleri çalışan ürünlere dönüştürüyorum. Merakımı disiplinli öğrenme ve üretimle birleştiriyor; kullanıcı deneyimine ve anlaşılır koda önem veriyorum."
+            data-en="I turn ideas into working projects across web and game development. I pair curiosity with consistent learning and building, with a focus on user experience and clear code.">
+            Web ve oyun geliştirme alanlarında fikirleri çalışan ürünlere
+            dönüştürüyorum. Merakımı disiplinli öğrenme ve üretimle birleştiriyor;
+            kullanıcı deneyimine ve anlaşılır koda önem veriyorum.
+          </p>
+          <div class="hero-cta">
+            <a href="#projeler" class="btn btn-primary" data-tr="Projelerimi incele" data-en="Explore my projects">Projelerimi incele <span aria-hidden="true">↗</span></a>
+            <a href="cv.pdf" download class="btn btn-outline" data-tr="Özgeçmişi indir" data-en="Download résumé">Özgeçmişi indir <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-stack">
+            <span data-tr="Odaklandığım teknolojiler" data-en="Technologies I focus on">Odaklandığım teknolojiler</span>
+            <div class="hero-stack-tags"><span>JavaScript</span><span>Node.js</span><span>Cloudflare</span><span>Unity</span></div>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Kısa profil">
+          <div class="hero-panel-top"><span>PORTFOLIO / 2026</span><span class="hero-panel-dot"></span></div>
+          <img
+            class="hero-photo"
+            src="Photos/IMG-20260918-WA0034(1).jpg"
+            alt="Samed Özdemir"
+            width="300"
+            height="300"
+            fetchpriority="high"
+          />
+          <p class="hero-panel-kicker" data-tr="MERAKLA ÖĞREN · ÜRETEREK GELİŞ" data-en="LEARN WITH CURIOSITY · GROW BY BUILDING">MERAKLA ÖĞREN · ÜRETEREK GELİŞ</p>
+          <div class="hero-code" aria-hidden="true">
+            <span><i>01</i> <b>const</b> focus = [</span>
+            <span><i>02</i> &nbsp; <em>"web development"</em>,</span>
+            <span><i>03</i> &nbsp; <em>"game development"</em></span>
+            <span><i>04</i> ];</span>
+          </div>
+        </aside>
       </div>
-      <div
-        class="hero-eyebrow"
-        data-tr="Yazılım Geliştirici"
-        data-en="Software Developer"
-      >
-        Yazılım Geliştirici
-      </div>
-      <h1>
-        <span data-tr="Merhaba, ben" data-en="Hi there, I'm">Merhaba, ben</span
-        ><br />
-        <span class="typing-line">
-          <span class="typing-text" id="typingEl"></span>
-          <span class="cursor"></span>
-        </span>
-      </h1>
-      <p
-        class="hero-desc"
-        data-tr="Kullanıcı odaklı dijital ürünler geliştiriyorum; karmaşık sorunları anlaşılır ve sürdürülebilir çözümlere dönüştürüyorum."
-        data-en="I develop user-focused digital products and turn complex problems into clear, maintainable solutions."
-      >
-        Kullanıcı odaklı dijital ürünler geliştiriyorum; karmaşık sorunları
-        anlaşılır ve sürdürülebilir çözümlere dönüştürüyorum.
-      </p>
-      <div class="hero-cta">
-        <a
-          href="#projeler"
-          class="btn btn-primary"
-          data-tr="Projeleri gör →"
-          data-en="View Projects →"
-          >Projeleri gör →</a
-        >
-        <a
-          href="cv.pdf"
-          download
-          class="btn btn-outline"
-          data-tr="CV İndir ↓"
-          data-en="Download CV ↓"
-          >CV İndir ↓</a
-        >
-      </div>
+      <a class="hero-scroll" href="#hakkimda"><span></span><span data-tr="Keşfet" data-en="Scroll to explore">Keşfet</span></a>
     </section>
 
     <hr class="section-divider" />
@@ -136,48 +141,51 @@
         01 · Hakkımda
       </p>
       <h2>
-        <span data-tr="Kim olduğum" data-en="Who I am">Kim olduğum</span>
-        <span class="dim" data-tr="ve ne yapıyorum" data-en="and what I do"
-          >ve ne yapıyorum</span
-        >
+        <span data-tr="Öğrenmeye meraklı," data-en="Curious to learn,">Öğrenmeye meraklı,</span>
+        <span class="dim" data-tr="üretmeye odaklı." data-en="focused on building.">üretmeye odaklı.</span>
       </h2>
       <div class="about-grid fade-up">
         <div class="about-text">
           <p
-            data-tr="Yazılım geliştirmeye; karmaşık problemleri anlaşılır, güvenilir ve sürdürülebilir çözümlere dönüştürme tutkusu ile yaklaşıyorum."
-            data-en="I approach software development with the goal of turning complex problems into clear, reliable, and maintainable solutions."
+            data-tr="Web, backend ve oyun geliştirme alanlarında farklı teknolojileri bir araya getirerek fikirleri çalışan ürünlere dönüştürüyorum. Yeni araçları hızla öğrenip gerçek projelerde uygulamaya, kodu anlaşılır ve sürdürülebilir tutmaya önem veriyorum."
+            data-en="I bring together technologies across web, backend, and game development to turn ideas into working products. I enjoy learning tools quickly, applying them in real projects, and keeping my code clear and maintainable."
           >
-            Yazılım geliştirmeye; karmaşık problemleri anlaşılır, güvenilir ve
-            sürdürülebilir çözümlere dönüştürme tutkusu ile yaklaşıyorum.
+            Web, backend ve oyun geliştirme alanlarında farklı teknolojileri bir
+            araya getirerek fikirleri çalışan ürünlere dönüştürüyorum. Yeni
+            araçları hızla öğrenip gerçek projelerde uygulamaya, kodu anlaşılır
+            ve sürdürülebilir tutmaya önem veriyorum.
           </p>
           <p
-            data-tr="Takım çalışmasında açık iletişimi, sorumluluk almayı ve sürekli gelişimi önceliklendiren bir yaklaşım sergiliyorum. Yeni teknolojileri öğrenmek ve uygulanabilir projelerde kullanmak benim için sürekli bir çalışma biçimi."
-            data-en="I prioritize open communication, accountability, and continuous improvement in team environments. Learning new technologies and applying them in practical projects is an ongoing part of my work."
+            data-tr="HTML, CSS ve JavaScript ile web arayüzleri; Node.js ile backend; C, C#, Java ve Python ile programlama çalışmaları yapıyorum. MySQL, Cloudflare, Docker, Unity ve Arduino gibi araçlarla web dağıtımı, uygulama, oyun ve gömülü sistem alanlarında üretim yapıyorum. Geri bildirime açık, sorumluluk alarak ekip içinde birlikte üretmeye önem veren bir yaklaşımla ilerliyorum."
+            data-en="I build web interfaces with HTML, CSS, and JavaScript; backend projects with Node.js; and programming projects with C, C#, Java, and Python. I work across web delivery, applications, games, and embedded systems using tools such as MySQL, Cloudflare, Docker, Unity, and Arduino. I welcome feedback, take ownership, and value building as part of a team."
           >
-            Takım çalışmasında açık iletişimi, sorumluluk almayı ve sürekli
-            gelişimi önceliklendiren bir yaklaşım sergiliyorum. Yeni teknolojileri
-            öğrenmek ve uygulanabilir projelerde kullanmak benim için sürekli bir çalışma biçimi.
+            HTML, CSS ve JavaScript ile web arayüzleri; Node.js ile backend;
+            C, C#, Java ve Python ile programlama çalışmaları yapıyorum. MySQL,
+            Cloudflare, Docker, Unity ve Arduino gibi araçlarla web dağıtımı,
+            uygulama, oyun ve gömülü sistem alanlarında üretim yapıyorum.
+            Geri bildirime açık, sorumluluk alarak ekip içinde birlikte üretmeye
+            önem veren bir yaklaşımla ilerliyorum.
           </p>
         </div>
         <div class="about-stats">
           <div class="stat-card">
-            <div class="stat-num">Full Stack</div>
+            <div class="stat-num">06</div>
             <div
               class="stat-label"
-              data-tr="Geliştirme odağı"
-              data-en="Development focus"
+              data-tr="Paylaşılan sertifika"
+              data-en="Certificates"
             >
-              Geliştirme odağı
+              Paylaşılan sertifika
             </div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">Sürekli</div>
+            <div class="stat-num">01</div>
             <div
               class="stat-label"
-              data-tr="Öğrenme & gelişim"
-              data-en="Learning & growth"
+              data-tr="Öne çıkan oyun projesi"
+              data-en="Featured game project"
             >
-              Öğrenme & gelişim
+              Öne çıkan oyun projesi
             </div>
           </div>
         </div>
@@ -199,23 +207,36 @@
           >ve araçlarım</span
         >
       </h2>
+      <p class="skills-intro" data-tr="Web arayüzlerinden backend geliştirmeye, bulut dağıtımından oyun ve gömülü sistemlere uzanan çalışma alanlarım." data-en="My work spans web interfaces, backend development, cloud delivery, games, and embedded systems.">
+        Web arayüzlerinden backend geliştirmeye, bulut dağıtımından oyun ve
+        gömülü sistemlere uzanan çalışma alanlarım.
+      </p>
       <div class="skills-grid fade-up">
         <div class="skill-group">
-          <div class="skill-group-title" data-tr="Ön Yüz" data-en="Frontend">
-            Ön Yüz
+          <div class="skill-group-title" data-tr="Web geliştirme" data-en="Web development">
+            Web geliştirme
           </div>
           <div class="skill-tags">
             <span class="tag">HTML</span>
             <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Responsive Design</span>
           </div>
         </div>
         <div class="skill-group">
-          <div class="skill-group-title" data-tr="Arka Yüz" data-en="Backend">
-            Arka Yüz
+          <div class="skill-group-title" data-tr="Programlama" data-en="Programming">
+            Programlama
           </div>
           <div class="skill-tags">
+            <span class="tag">C</span>
             <span class="tag">Python</span>
+            <span class="tag">C#</span>
+            <span class="tag">Java</span>
           </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title" data-tr="Backend geliştirme" data-en="Backend development">Backend geliştirme</div>
+          <div class="skill-tags"><span class="tag">Node.js</span></div>
         </div>
         <div class="skill-group">
           <div
@@ -232,18 +253,29 @@
         <div class="skill-group">
           <div
             class="skill-group-title"
-            data-tr="DevOps & Araçlar"
-            data-en="DevOps & Tools"
+            data-tr="Geliştirme araçları"
+            data-en="Development tools"
           >
-            DevOps & Araçlar
+            Geliştirme araçları
           </div>
           <div class="skill-tags">
             <span class="tag">Docker</span>
             <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
             <span class="tag">Linux</span>
-            <span class="tag">Unity</span>
-            <span class="tag">Blender</span>
           </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title" data-tr="Bulut & dağıtım" data-en="Cloud & delivery">Bulut & dağıtım</div>
+          <div class="skill-tags"><span class="tag">Cloudflare</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title" data-tr="Oyun geliştirme" data-en="Game development">Oyun geliştirme</div>
+          <div class="skill-tags"><span class="tag">Unity</span><span class="tag">Unity Version Control</span><span class="tag">Blender</span></div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-title" data-tr="Gömülü sistemler" data-en="Embedded systems">Gömülü sistemler</div>
+          <div class="skill-tags"><span class="tag">Arduino Uno</span></div>
         </div>
       </div>
     </section>
@@ -266,21 +298,23 @@
       <div class="fade-up">
         <a href="https://wsamedozdemir.itch.io/quantumdisaster" target="_blank" rel="noopener noreferrer" class="project-card">
           <div>
-            <div class="project-num">01</div>
+            <div class="project-num" data-tr="ÖNE ÇIKAN PROJE · 01" data-en="FEATURED PROJECT · 01">ÖNE ÇIKAN PROJE · 01</div>
             <div
               class="project-name"
-              data-tr="2D Platform Oyunu"
-              data-en="2D Platform Game"
+              data-tr="Quantum Disaster"
+              data-en="Quantum Disaster"
             >
-              2D Platform Oyunu
+              Quantum Disaster
             </div>
             <div
               class="project-desc"
-              data-tr="Unity ve C# ile geliştirilen, kuantum bozulmalarını dengelemeye dayalı problem çözme odaklı bir 2D platform oyunu."
-              data-en="A problem-solving 2D platform game built with Unity and C#, centered on stabilizing disrupted quantum states."
+              data-tr="Unity ve C# ile geliştirilen bu 2D platform oyununda oyuncular, kuantum dengesizliklerini çözerek bozulan durumları stabilize ediyor. Proje; oyun mekaniği, problem çözme ve ekip içinde üretim deneyimini bir araya getiriyor."
+              data-en="Built with Unity and C#, this 2D platform game challenges players to stabilize disrupted quantum states. The project brings together game mechanics, problem-solving, and collaborative development."
             >
-              Unity ve C# ile geliştirilen, kuantum bozulmalarını dengelemeye
-              dayalı problem çözme odaklı bir 2D platform oyunu.
+              Unity ve C# ile geliştirilen bu 2D platform oyununda oyuncular,
+              kuantum dengesizliklerini çözerek bozulan durumları stabilize ediyor.
+              Proje; oyun mekaniği, problem çözme ve ekip içinde üretim deneyimini
+              bir araya getiriyor.
             </div>
             <div class="project-tech">
               <span class="project-tag">Unity</span>
@@ -288,7 +322,19 @@
               <span class="project-tag">UVCS</span>
             </div>
           </div>
-          <div class="project-arrow">↗</div>
+          <div class="project-visual" aria-hidden="true">
+            <span class="project-visual-orbit orbit-one"></span>
+            <span class="project-visual-orbit orbit-two"></span>
+            <img
+              class="project-image"
+              src="Photos/OyunLogoYeni.png"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="project-visual-caption">UNITY / 2D</span>
+          </div>
+          <span class="project-open"><span data-tr="Projeyi incele" data-en="View project">Projeyi incele</span><span aria-hidden="true">↗</span></span>
         </a>
       </div>
     </section>
@@ -363,7 +409,7 @@
         </a>
 
         <a
-          class="cert-card"
+          class="cert-card cert-extra"
           href="Sertifikalar/Siber_Güvenliğe_Giriş_Sertifika.pdf"
           target="_blank"
           rel="noopener noreferrer"
@@ -414,7 +460,7 @@
         </a>
 
         <a
-          class="cert-card cert-extra"
+          class="cert-card"
           href="Sertifikalar/Samed Özdemir - Oyun Programlama 201_ Oyun Motorları ve Çalışma Prensipleri.pdf"
           target="_blank"
           rel="noopener noreferrer"
@@ -455,11 +501,11 @@
           Yeni bir proje geliştirmek, iş birliği fırsatlarını değerlendirmek
           veya fikirlerinizi paylaşmak için benimle iletişime geçebilirsiniz.
         </p>
-        <a href="https://mail.google.com/mail/?view=cm&to=samedozdemir12@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-email">
+        <a href="mailto:samedozdemir12@gmail.com" class="contact-email">
           samedozdemir12@gmail.com</a
         >
         <div class="social-links">
-          <a href="https://github.com/wsamedozdemir" class="social-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/SamedOzdemir0" class="social-link" target="_blank" rel="noopener noreferrer">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
               <path
                 d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
@@ -487,19 +533,20 @@
         </div>
       </div>
     </section>
+    </main>
 
     <!-- ─── FOOTER ─── -->
     <footer>
       <p
-        data-tr="© 2025 Samed Özdemir · İstanbul, Türkiye · Elle kodlandı ✦"
-        data-en="© 2025 Samed Özdemir · Istanbul, Turkey · Handcrafted ✦"
+        data-tr="© 2026 Samed Özdemir · İstanbul, Türkiye · Tasarlandı ve kodlandı."
+        data-en="© 2026 Samed Özdemir · Istanbul, Turkey · Designed and built with care."
       >
-        © 2026 Samed Özdemir · İstanbul, Türkiye · Elle kodlandı ✦
+        © 2026 Samed Özdemir · İstanbul, Türkiye · Tasarlandı ve kodlandı.
       </p>
     </footer>
 
     <!-- ─── BACK TO TOP ─── -->
-    <button id="back-top" title="Yukarı çık" aria-label="Yukarı çık">↑</button>
+    <button id="back-top" type="button" title="Yukarı çık" aria-label="Yukarı çık">↑</button>
 
     <script src="script.js"></script>
   </body>

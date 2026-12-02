@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#111118"/>
-  <path d="M43.8 15H24.2C17.47 15 12 20.47 12 27.2S17.47 39.4 24.2 39.4h15.6C43.47 39.4 46 42 46 45.2S43.47 51 40.2 51H17" fill="none" stroke="#9c92ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M20 51h20.2C46.48 51 52 45.48 52 38.8S46.48 26.6 39.8 26.6H24.2C20.2 26.6 17 23.4 17 19.4" fill="none" stroke="#f4f4f7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#211d3b"/>
+      <stop offset="1" stop-color="#101018"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b9aaff"/>
+      <stop offset="1" stop-color="#7c6ef7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="17" fill="url(#background)" stroke="#a69aff" stroke-opacity=".28"/>
+  <text x="29" y="47" fill="#f8f7ff" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="-3" text-anchor="middle">S</text>
+  <circle cx="49" cy="45" r="3.5" fill="url(#accent)"/>
 </svg>

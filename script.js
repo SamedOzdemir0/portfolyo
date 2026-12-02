@@ -17,49 +17,7 @@
     }
   }
 
-  /* ─── TYPING EFFECT ─── */
-  const wordsTR = ['Samed Özdemir', 'Geliştirici', 'Problem Çözücü'];
-  const wordsEN = ['Samed Özdemir', 'Developer', 'Problem Solver'];
-
   let lang = safeGetStorage('portfolio-lang') === 'en' ? 'en' : 'tr';
-  let wordIdx = 0;
-  let charIdx = 0;
-  let deleting = false;
-
-  const typingEl = document.getElementById('typingEl');
-
-  function getWords() {
-    return lang === 'tr' ? wordsTR : wordsEN;
-  }
-
-  function type() {
-    if (!typingEl) return;
-    const words = getWords();
-    const word = words[wordIdx % words.length];
-
-    if (!deleting) {
-      charIdx++;
-      typingEl.textContent = word.slice(0, charIdx);
-      if (charIdx === word.length) {
-        deleting = true;
-        setTimeout(type, 1800);
-        return;
-      }
-    } else {
-      charIdx--;
-      typingEl.textContent = word.slice(0, charIdx);
-      if (charIdx === 0) {
-        deleting = false;
-        wordIdx++;
-        setTimeout(type, 300);
-        return;
-      }
-    }
-
-    setTimeout(type, deleting ? 60 : 90);
-  }
-
-  type();
 
   /* ─── THEME TOGGLE ─── */
   const body = document.body;
@@ -75,6 +33,11 @@
     const isDark = body.getAttribute('data-theme') === 'dark';
     if (themeBtn) {
       themeBtn.textContent = isDark ? '☀️' : '🌙';
+      const label = lang === 'tr'
+        ? (isDark ? 'Açık temaya geç' : 'Koyu temaya geç')
+        : (isDark ? 'Switch to light theme' : 'Switch to dark theme');
+      themeBtn.setAttribute('aria-label', label);
+      themeBtn.title = label;
     }
     if (themeMeta) {
       themeMeta.setAttribute('content', isDark ? '#0d0d0f' : '#f8f8fb');
@@ -125,6 +88,8 @@
     lang = safeLang;
     if (langBtn) {
       langBtn.textContent = safeLang === 'tr' ? 'EN' : 'TR';
+      langBtn.setAttribute('aria-label', safeLang === 'tr' ? 'Dili İngilizce yap' : 'Switch language to Turkish');
+      langBtn.title = safeLang === 'tr' ? 'Dili İngilizce yap' : 'Switch language to Turkish';
     }
     safeSetStorage('portfolio-lang', safeLang);
 
@@ -136,11 +101,21 @@
     });
 
     document.documentElement.lang = safeLang;
-
-    // Typing animasyonunu sıfırla
-    wordIdx = 0;
-    charIdx = 0;
-    deleting = false;
+    document.title = safeLang === 'tr'
+      ? 'Samed Özdemir | Yazılım Geliştirici'
+      : 'Samed Özdemir | Software Developer';
+    const nav = document.querySelector('[data-nav-label]');
+    if (nav) nav.setAttribute('aria-label', safeLang === 'tr' ? 'Ana menü' : 'Main navigation');
+    const menuButton = document.getElementById('menuBtn');
+    if (menuButton) {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      const label = safeLang === 'tr'
+        ? (isOpen ? 'Menüyü kapat' : 'Menüyü aç')
+        : (isOpen ? 'Close menu' : 'Open menu');
+      menuButton.setAttribute('aria-label', label);
+      menuButton.title = label;
+    }
+    syncThemeUI();
   }
 
   if (langBtn) {
